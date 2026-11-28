@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:52:03.467060+00:00",
+  "generated_at": "2026-11-28T22:09:40.878638+00:00",
   "scope": "Garmin running activities since July 2024",
   "summary": {
     "this_month_km": 134.9,
@@ -11,30 +11,30 @@
   "training_trend": {
     "period_days": 28,
     "current": {
-      "distance_km": 141.6,
-      "run_count": 16,
-      "duration_hours": 11.0,
-      "avg_pace_per_km": "4:40",
+      "distance_km": 134.9,
+      "run_count": 14,
+      "duration_hours": 10.6,
+      "avg_pace_per_km": "4:43",
       "avg_hr": 154,
       "longest_run_km": 12.1
     },
     "previous": {
-      "distance_km": 141.9,
-      "run_count": 23,
-      "duration_hours": 11.7,
-      "avg_pace_per_km": "4:57",
-      "avg_hr": 148,
+      "distance_km": 148.6,
+      "run_count": 25,
+      "duration_hours": 12.1,
+      "avg_pace_per_km": "4:54",
+      "avg_hr": 149,
       "longest_run_km": 12.0
     },
-    "distance_change_pct": -0.2,
-    "direction": "steady",
+    "distance_change_pct": -9.2,
+    "direction": "down",
     "weekly": [
       {
         "label": "W1",
         "date_range": "Oct 31–Nov 06",
-        "distance_km": 49.3,
-        "run_count": 6,
-        "avg_pace_per_km": "4:27"
+        "distance_km": 42.6,
+        "run_count": 4,
+        "avg_pace_per_km": "4:32"
       },
       {
         "label": "W2",
