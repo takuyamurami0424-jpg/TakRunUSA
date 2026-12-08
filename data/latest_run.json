@@ -1,18 +1,18 @@
 {
-  "activity_id": 25292104629,
+  "activity_id": 25323021033,
   "activity_name": "Adairsville ラン",
   "activity_name_en": "Adairsville Run",
-  "date": "2026-12-04 12:23:45",
-  "distance_km": 10.01,
-  "duration_minutes": 51.1,
-  "pace_per_km": "5:06",
-  "average_hr": 157,
-  "maximum_hr": 166,
-  "elevation_m": 54,
+  "date": "2026-12-07 12:31:10",
+  "distance_km": 10.12,
+  "duration_minutes": 53.3,
+  "pace_per_km": "5:16",
+  "average_hr": 151,
+  "maximum_hr": 167,
+  "elevation_m": 63,
   "estimated_run_type": "Easy / Steady Run",
   "score": 85,
   "grade": "A",
   "comment": "安定した有酸素トレーニングと推定されます。",
   "comment_en": "This appears to be a steady and controlled aerobic training run.",
-  "updated_at": "2026-12-05T02:55:30.294685+00:00"
+  "updated_at": "2026-12-08T04:25:49.864639+00:00"
 }
