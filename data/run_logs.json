@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-08T04:25:59.936215+00:00",
+  "generated_at": "2026-12-08T21:24:34.209931+00:00",
   "count": 50,
   "runs": [
+    {
+      "activity_id": 25334065111,
+      "activity_name": "Adairsville ラン",
+      "activity_name_en": "Adairsville Run",
+      "date": "2026-12-08 12:25:48",
+      "distance_km": 5.01,
+      "duration_minutes": 27.7,
+      "pace_per_km": "5:32",
+      "average_hr": 143,
+      "maximum_hr": 152,
+      "elevation_m": 37,
+      "estimated_run_type": "Easy / Steady Run",
+      "score": 85,
+      "grade": "A",
+      "comment": "安定した有酸素トレーニングと推定されます。",
+      "comment_en": "This appears to be a steady and controlled aerobic training run."
+    },
     {
       "activity_id": 25323021033,
       "activity_name": "Adairsville ラン",
@@ -834,23 +851,6 @@
       "grade": "A",
       "comment": "安定した有酸素トレーニングと推定されます。",
       "comment_en": "This appears to be a steady and controlled aerobic training run."
-    },
-    {
-      "activity_id": 24548044357,
-      "activity_name": "Kennesaw ラン",
-      "activity_name_en": "Kennesaw Run",
-      "date": "2026-09-29 18:39:53",
-      "distance_km": 0.79,
-      "duration_minutes": 4.5,
-      "pace_per_km": "5:47",
-      "average_hr": 139,
-      "maximum_hr": 145,
-      "elevation_m": 12,
-      "estimated_run_type": "Recovery Run",
-      "score": 90,
-      "grade": "A",
-      "comment": "心拍を抑えた回復目的のランとして、適切にコントロールされています。",
-      "comment_en": "This was a well-controlled recovery run with an appropriately low heart rate."
     }
   ]
 }
