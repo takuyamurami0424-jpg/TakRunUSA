@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-09T16:51:14.134788+00:00",
+  "generated_at": "2026-12-10T09:43:13.729147+00:00",
   "scope": "Garmin running activities since July 2024",
   "summary": {
     "this_month_km": 43.2,
     "this_year_km": 2034.1,
-    "last_7_days_km": 43.2,
+    "last_7_days_km": 35.2,
     "total_km": 4606.5,
     "activity_count": 660
   },
   "training_trend": {
     "period_days": 28,
     "current": {
-      "distance_km": 113.3,
-      "run_count": 13,
-      "duration_hours": 9.4,
-      "avg_pace_per_km": "4:59",
-      "avg_hr": 152,
+      "distance_km": 102.3,
+      "run_count": 12,
+      "duration_hours": 8.5,
+      "avg_pace_per_km": "5:00",
+      "avg_hr": 153,
       "longest_run_km": 11.3
     },
     "previous": {
-      "distance_km": 153.2,
+      "distance_km": 154.2,
       "run_count": 21,
-      "duration_hours": 11.9,
-      "avg_pace_per_km": "4:41",
+      "duration_hours": 12.0,
+      "avg_pace_per_km": "4:39",
       "avg_hr": 153,
       "longest_run_km": 12.1
     },
-    "distance_change_pct": -26.0,
+    "distance_change_pct": -33.7,
     "direction": "down",
     "weekly": [
       {
         "label": "W1",
-        "date_range": "Nov 11–Nov 17",
-        "distance_km": 39.8,
-        "run_count": 5,
-        "avg_pace_per_km": "4:49"
+        "date_range": "Nov 12–Nov 18",
+        "distance_km": 28.8,
+        "run_count": 4,
+        "avg_pace_per_km": "4:48"
       },
       {
         "label": "W2",
-        "date_range": "Nov 18–Nov 24",
+        "date_range": "Nov 19–Nov 25",
         "distance_km": 20.3,
         "run_count": 2,
         "avg_pace_per_km": "5:04"
       },
       {
         "label": "W3",
-        "date_range": "Nov 25–Dec 01",
-        "distance_km": 10.1,
-        "run_count": 1,
-        "avg_pace_per_km": "4:30"
+        "date_range": "Nov 26–Dec 02",
+        "distance_km": 18.1,
+        "run_count": 2,
+        "avg_pace_per_km": "4:49"
       },
       {
         "label": "W4",
-        "date_range": "Dec 02–Dec 08",
-        "distance_km": 43.2,
-        "run_count": 5,
+        "date_range": "Dec 03–Dec 09",
+        "distance_km": 35.2,
+        "run_count": 4,
         "avg_pace_per_km": "5:12"
       }
     ]
