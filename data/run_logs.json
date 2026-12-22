@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-21T22:39:37.068278+00:00",
+  "generated_at": "2026-12-22T20:53:09.431081+00:00",
   "count": 50,
   "runs": [
+    {
+      "activity_id": 25476042979,
+      "activity_name": "Adairsville ラン",
+      "activity_name_en": "Adairsville Run",
+      "date": "2026-12-22 12:27:33",
+      "distance_km": 10.01,
+      "duration_minutes": 46.9,
+      "pace_per_km": "4:41",
+      "average_hr": 160,
+      "maximum_hr": 173,
+      "elevation_m": 65,
+      "estimated_run_type": "Easy / Steady Run",
+      "score": 85,
+      "grade": "A",
+      "comment": "安定した有酸素トレーニングと推定されます。",
+      "comment_en": "This appears to be a steady and controlled aerobic training run."
+    },
     {
       "activity_id": 25463681780,
       "activity_name": "Cobb County ラン",
@@ -834,23 +851,6 @@
       "grade": "A",
       "comment": "心拍を抑えた回復目的のランとして、適切にコントロールされています。",
       "comment_en": "This was a well-controlled recovery run with an appropriately low heart rate."
-    },
-    {
-      "activity_id": 24629931286,
-      "activity_name": "Adairsville ラン",
-      "activity_name_en": "Adairsville Run",
-      "date": "2026-10-06 12:24:11",
-      "distance_km": 10.01,
-      "duration_minutes": 51.7,
-      "pace_per_km": "5:10",
-      "average_hr": 149,
-      "maximum_hr": 162,
-      "elevation_m": 82,
-      "estimated_run_type": "Easy / Steady Run",
-      "score": 85,
-      "grade": "A",
-      "comment": "安定した有酸素トレーニングと推定されます。",
-      "comment_en": "This appears to be a steady and controlled aerobic training run."
     }
   ]
 }
