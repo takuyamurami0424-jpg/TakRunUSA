@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-24T10:28:15.554430+00:00",
+  "generated_at": "2026-12-24T20:41:17.278983+00:00",
   "scope": "Garmin running activities since July 2024",
   "summary": {
-    "this_month_km": 113.4,
-    "this_year_km": 2104.4,
-    "last_7_days_km": 35.4,
-    "total_km": 4676.7,
-    "activity_count": 669
+    "this_month_km": 123.3,
+    "this_year_km": 2114.3,
+    "last_7_days_km": 45.3,
+    "total_km": 4686.6,
+    "activity_count": 670
   },
   "training_trend": {
     "period_days": 28,
     "current": {
-      "distance_km": 123.5,
+      "distance_km": 123.3,
       "run_count": 15,
-      "duration_hours": 10.4,
-      "avg_pace_per_km": "5:04",
+      "duration_hours": 10.3,
+      "avg_pace_per_km": "5:01",
       "avg_hr": 153,
       "longest_run_km": 12.9
     },
     "previous": {
       "distance_km": 143.2,
       "run_count": 17,
-      "duration_hours": 11.3,
-      "avg_pace_per_km": "4:45",
-      "avg_hr": 152,
+      "duration_hours": 11.2,
+      "avg_pace_per_km": "4:41",
+      "avg_hr": 154,
       "longest_run_km": 12.1
     },
-    "distance_change_pct": -13.8,
+    "distance_change_pct": -13.9,
     "direction": "down",
     "weekly": [
       {
         "label": "W1",
         "date_range": "Nov 26–Dec 02",
-        "distance_km": 18.1,
+        "distance_km": 18.0,
         "run_count": 2,
-        "avg_pace_per_km": "4:49"
+        "avg_pace_per_km": "5:08"
       },
       {
         "label": "W2",
         "date_range": "Dec 03–Dec 09",
-        "distance_km": 35.2,
-        "run_count": 4,
-        "avg_pace_per_km": "5:12"
+        "distance_km": 25.1,
+        "run_count": 3,
+        "avg_pace_per_km": "5:15"
       },
       {
         "label": "W3",
@@ -53,9 +53,9 @@
       {
         "label": "W4",
         "date_range": "Dec 17–Dec 23",
-        "distance_km": 35.4,
-        "run_count": 5,
-        "avg_pace_per_km": "5:07"
+        "distance_km": 45.3,
+        "run_count": 6,
+        "avg_pace_per_km": "4:52"
       }
     ]
   },
@@ -141,7 +141,7 @@
       "key": "2026-12",
       "label": "Dec",
       "year": 2026,
-      "distance_km": 113.4,
+      "distance_km": 123.3,
       "is_current": true
     }
   ],
