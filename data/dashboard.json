@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:41:17.278983+00:00",
+  "generated_at": "2026-12-25T01:23:21.054419+00:00",
   "scope": "Garmin running activities since July 2024",
   "summary": {
     "this_month_km": 123.3,
@@ -19,14 +19,14 @@
       "longest_run_km": 12.9
     },
     "previous": {
-      "distance_km": 143.2,
-      "run_count": 17,
-      "duration_hours": 11.2,
-      "avg_pace_per_km": "4:41",
+      "distance_km": 141.6,
+      "run_count": 16,
+      "duration_hours": 11.0,
+      "avg_pace_per_km": "4:40",
       "avg_hr": 154,
       "longest_run_km": 12.1
     },
-    "distance_change_pct": -13.9,
+    "distance_change_pct": -12.9,
     "direction": "down",
     "weekly": [
       {
