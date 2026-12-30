@@ -1,18 +1,18 @@
 {
-  "activity_id": 25535722200,
-  "activity_name": "Adairsville - Threshold",
-  "activity_name_en": "Adairsville - Threshold",
-  "date": "2026-12-28 12:21:28",
-  "distance_km": 11.04,
-  "duration_minutes": 53.8,
-  "pace_per_km": "4:52",
+  "activity_id": 25558961378,
+  "activity_name": "Adairsville - Base",
+  "activity_name_en": "Adairsville - Base",
+  "date": "2026-12-30 12:31:51",
+  "distance_km": 12.03,
+  "duration_minutes": 54.8,
+  "pace_per_km": "4:33",
   "average_hr": 161,
-  "maximum_hr": 181,
-  "elevation_m": 84,
+  "maximum_hr": 171,
+  "elevation_m": 76,
   "estimated_run_type": "Easy / Steady Run",
   "score": 85,
   "grade": "A",
   "comment": "安定した有酸素トレーニングと推定されます。",
   "comment_en": "This appears to be a steady and controlled aerobic training run.",
-  "updated_at": "2026-12-29T00:13:01.630244+00:00"
+  "updated_at": "2026-12-30T21:26:28.635099+00:00"
 }

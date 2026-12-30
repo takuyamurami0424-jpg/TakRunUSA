@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-29T00:13:12.537106+00:00",
+  "generated_at": "2026-12-30T21:26:40.141233+00:00",
   "count": 50,
   "runs": [
+    {
+      "activity_id": 25558961378,
+      "activity_name": "Adairsville - Base",
+      "activity_name_en": "Adairsville - Base",
+      "date": "2026-12-30 12:31:51",
+      "distance_km": 12.03,
+      "duration_minutes": 54.8,
+      "pace_per_km": "4:33",
+      "average_hr": 161,
+      "maximum_hr": 171,
+      "elevation_m": 76,
+      "estimated_run_type": "Easy / Steady Run",
+      "score": 85,
+      "grade": "A",
+      "comment": "安定した有酸素トレーニングと推定されます。",
+      "comment_en": "This appears to be a steady and controlled aerobic training run."
+    },
     {
       "activity_id": 25535722200,
       "activity_name": "Adairsville - Threshold",
@@ -834,23 +851,6 @@
       "grade": "A",
       "comment": "安定した有酸素トレーニングと推定されます。",
       "comment_en": "This appears to be a steady and controlled aerobic training run."
-    },
-    {
-      "activity_id": 24665206553,
-      "activity_name": "Adairsville ラン",
-      "activity_name_en": "Adairsville Run",
-      "date": "2026-10-09 12:23:54",
-      "distance_km": 5.0,
-      "duration_minutes": 27.1,
-      "pace_per_km": "5:26",
-      "average_hr": 135,
-      "maximum_hr": 148,
-      "elevation_m": 35,
-      "estimated_run_type": "Recovery Run",
-      "score": 90,
-      "grade": "A",
-      "comment": "心拍を抑えた回復目的のランとして、適切にコントロールされています。",
-      "comment_en": "This was a well-controlled recovery run with an appropriately low heart rate."
     }
   ]
 }
